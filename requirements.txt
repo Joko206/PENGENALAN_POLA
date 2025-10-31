@@ -1,0 +1,12 @@
+# Requirements untuk Sistem MFCC Sederhana
+# ==========================================
+
+# Audio processing library utama
+librosa>=0.10.0
+
+# Core libraries
+numpy>=1.21.0
+pandas>=1.5.0
+
+# Audio I/O support
+soundfile>=0.12.0
